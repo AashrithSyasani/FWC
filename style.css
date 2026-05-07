@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    /* background-color: #f0f0f0; */
+    height: 4.5rem;
+}
+
+/* .container {
+
+} */
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex; 
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+}
+
+nav button {
+    background-color: #4caf4f;
+    border: none;
+    cursor: pointer;
+    border-radius: 2.7px;
+    height: 32px;
+    width: 130px;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+nav button img {
+    margin-left: 10px;
+}
+.hero{
+    background-color:lightgray;
+    /* background: url("./assets/G1.svg")no-repeat center center; */
+    /* background-size: stretch; */
+}
+.hero-content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px 25px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.left h1 span{
+    color: #4caf4f;
+}
+
+.left p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4f4f4f;
+    width: 500px;
+}
+.left button{
+    background-color: #4caf4f;
+    border: none;
+    border-radius: 2.7px;
+    height: 36px;
+    width: 130px;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 20px;
+
+}
+.right img{
+    width: 400px;
+    height: 400px;
+}
+.ser-left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transform: scale(0.8);
+}
+.ser-left h1{
+font-size: 40px;
+}
+.ser-left p{
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+
+}
+.services{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px 25px;
+    font-family: "Inter";
+}
+.service-card img{
+    width: 45px;
+    height: 45px;
+}
+.ser-right{
+    display: grid;
+    justify-content: center;
+    gap: 50px;
+    grid-template-columns: repeat(2,1fr);
+    transform: scale(0.8);
+}
+.service-card{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-direction: row;
+}
+.inner{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    line-height: 0.8;
+    
+}
+.inner h3{
+    font-size: 20px;
+    font-weight: bolder;
+}
+.inner p{
+    color:#4f4f4f;
+    font: bold;
+}
+
+
